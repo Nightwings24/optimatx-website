@@ -14,26 +14,48 @@ interface Node {
   color: CategoryColor;
 }
 
+// Column bands (design.md §8): Foundations -> Core -> Advanced. Every node
+// sits on the same 64px vertical rhythm; each column is vertically centered
+// within the tallest column (Advanced, 6 nodes) so the map stays balanced as
+// roadmaps are added. Colors are per-column, not per-topic, on purpose - the
+// map reads left-to-right as a pipeline, not as five topic categories.
 const nodes: Node[] = [
-  { id: "calc", label: "Calculus", x: 20, y: 78, color: "accent" },
-  { id: "linalg", label: "Linear Algebra", x: 20, y: 232, color: "accent" },
-  { id: "analysis", label: "Real Analysis", x: 384, y: 28, color: "amber" },
-  { id: "prob", label: "Probability", x: 384, y: 154, color: "amber" },
-  { id: "absalg", label: "Abstract Algebra", x: 384, y: 280, color: "amber" },
-  { id: "complex", label: "Complex Analysis", x: 748, y: 28, color: "lime" },
-  { id: "opt", label: "Optimization", x: 748, y: 154, color: "lime" },
-  { id: "measure", label: "Measure Theory", x: 748, y: 280, color: "lime" },
+  // Foundations
+  { id: "calc", label: "Calculus", x: 20, y: 116, color: "accent" },
+  { id: "linalg", label: "Linear Algebra", x: 20, y: 180, color: "accent" },
+  { id: "discrete", label: "Discrete Math", x: 20, y: 244, color: "accent" },
+  // Core
+  { id: "analysis", label: "Real Analysis", x: 384, y: 84, color: "amber" },
+  { id: "prob", label: "Probability", x: 384, y: 148, color: "amber" },
+  { id: "absalg", label: "Abstract Algebra", x: 384, y: 212, color: "amber" },
+  { id: "diffeq", label: "Diff. Equations", x: 384, y: 276, color: "amber" },
+  // Advanced
+  { id: "complex", label: "Complex Analysis", x: 748, y: 20, color: "lime" },
+  { id: "opt", label: "Optimization", x: 748, y: 84, color: "lime" },
+  { id: "measure", label: "Measure Theory", x: 748, y: 148, color: "lime" },
+  { id: "mlmath", label: "Math for ML", x: 748, y: 212, color: "lime" },
+  { id: "numtheory", label: "Number Theory", x: 748, y: 276, color: "lime" },
+  { id: "quant", label: "Quant Finance", x: 748, y: 340, color: "lime" },
 ];
 
 const edges: [string, string][] = [
   ["calc", "analysis"],
   ["calc", "prob"],
+  ["calc", "diffeq"],
   ["linalg", "absalg"],
   ["linalg", "opt"],
+  ["linalg", "diffeq"],
+  ["linalg", "mlmath"],
+  ["discrete", "absalg"],
+  ["discrete", "numtheory"],
   ["analysis", "complex"],
   ["analysis", "measure"],
   ["analysis", "opt"],
   ["prob", "opt"],
+  ["prob", "mlmath"],
+  ["prob", "quant"],
+  ["opt", "mlmath"],
+  ["diffeq", "quant"],
 ];
 
 const byId = (id: string) => nodes.find((n) => n.id === id)!;
@@ -42,7 +64,7 @@ export function CurriculumMap() {
   return (
     <div className="overflow-x-auto rounded-card border-[1.5px] border-line2 bg-surface p-4">
       <svg
-        viewBox="0 0 920 348"
+        viewBox="0 0 920 440"
         className="h-auto w-full min-w-[680px]"
         role="img"
         aria-label="Prerequisite map of core mathematics areas"
@@ -126,7 +148,7 @@ export function CurriculumMap() {
           <text
             key={col.label}
             x={col.x}
-            y={340}
+            y={422}
             textAnchor="middle"
             fill="var(--ink3)"
             fontSize="11"

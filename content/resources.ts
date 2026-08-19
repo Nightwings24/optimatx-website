@@ -29,22 +29,31 @@ export const roadmaps: Roadmap[] = [
     steps: [
       {
         title: "Single-variable calculus",
-        detail: "Limits, derivatives, integrals - the computational base.",
+        detail:
+          "Limits, derivatives, integrals - the computational base. Book: Calculus (Spivak) for rigour, or Stewart for a gentler start.",
         href: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
       },
       {
         title: "Sequences & series",
-        detail: "Convergence, Cauchy sequences, and when infinite sums behave.",
+        detail:
+          "Convergence, Cauchy sequences, and when infinite sums behave. Book: Ch. 2 of Understanding Analysis (Abbott).",
+        href: "https://www.khanacademy.org/math/ap-calculus-bc/bc-series",
       },
       {
         title: "Continuity & differentiation",
-        detail: "The epsilon-delta definitions, done carefully.",
+        detail:
+          "The epsilon-delta definitions, done carefully. Book: Understanding Analysis (Abbott), or Rudin's Principles of Mathematical Analysis once you want more.",
         href: "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/",
       },
-      { title: "Riemann integration", detail: "Building the integral from scratch." },
+      {
+        title: "Riemann integration",
+        detail: "Building the integral from scratch, the way Abbott and Rudin both do it.",
+        href: "https://ramanujan.math.trinity.edu/wtrench/texts/TRENCH_REAL_ANALYSIS.PDF",
+      },
       {
         title: "Metric spaces",
-        detail: "Generalising distance - the gateway to topology.",
+        detail:
+          "Generalising distance - the gateway to topology. Book: Ch. 2 of Rudin covers this in a dozen dense, worthwhile pages.",
       },
     ],
   },
@@ -57,16 +66,25 @@ export const roadmaps: Roadmap[] = [
     steps: [
       {
         title: "Matrices & vector spaces",
-        detail: "Start with visual intuition before the abstraction.",
+        detail:
+          "Start with visual intuition before the abstraction. Book: Linear Algebra Done Right (Axler) for concepts, Strang for computation.",
         href: "https://www.3blue1brown.com/topics/linear-algebra",
       },
       {
         title: "Linear maps & eigenvalues",
-        detail: "The heart of the subject.",
+        detail: "The heart of the subject - Gilbert Strang's full course, free.",
         href: "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
       },
-      { title: "Groups", detail: "Symmetry, and the first algebraic structure." },
-      { title: "Rings & fields", detail: "Where number systems come from." },
+      {
+        title: "Groups",
+        detail: "Symmetry, and the first algebraic structure - Socratica's abstract algebra series is a good visual start.",
+        href: "https://www.youtube.com/@Socratica",
+      },
+      {
+        title: "Rings & fields",
+        detail:
+          "Where number systems come from. Book: Contemporary Abstract Algebra (Gallian) for a first pass, Dummit & Foote for depth.",
+      },
     ],
   },
   {
@@ -76,15 +94,31 @@ export const roadmaps: Roadmap[] = [
     color: "amber",
     blurb: "Reasoning under uncertainty - from counting to the central limit theorem.",
     steps: [
-      { title: "Counting", detail: "Combinatorics: counting without listing." },
+      {
+        title: "Counting",
+        detail:
+          "Combinatorics: counting without listing. Book: Ch. 1 of A First Course in Probability (Sheldon Ross).",
+      },
       {
         title: "Probability spaces",
-        detail: "Axioms, conditioning, and Bayes' rule.",
+        detail: "Axioms, conditioning, and Bayes' rule - Joe Blitzstein's Stat 110, the best free course on this.",
         href: "https://projects.iq.harvard.edu/stat110/home",
       },
-      { title: "Random variables", detail: "Distributions, expectation, variance." },
-      { title: "Limit theorems", detail: "The law of large numbers and the CLT." },
-      { title: "Markov chains", detail: "Randomness with memory." },
+      {
+        title: "Random variables",
+        detail: "Distributions, expectation, variance. Book: Introduction to Probability (Blitzstein & Hwang) - free.",
+        href: "https://probabilitybook.net/",
+      },
+      {
+        title: "Limit theorems",
+        detail: "The law of large numbers and the CLT, explained without the measure theory - StatQuest.",
+        href: "https://www.youtube.com/@statquest",
+      },
+      {
+        title: "Markov chains",
+        detail: "Randomness with memory - an interactive visual walkthrough, no equations required to start.",
+        href: "https://setosa.io/ev/markov-chains/",
+      },
     ],
   },
   {
@@ -96,7 +130,7 @@ export const roadmaps: Roadmap[] = [
     steps: [
       {
         title: "Convex sets & functions",
-        detail: "Why convexity makes optimization tractable.",
+        detail: "Why convexity makes optimization tractable - Boyd & Vandenberghe's book, free and canonical.",
         href: "https://web.stanford.edu/~boyd/cvxbook/",
       },
       {
@@ -104,8 +138,15 @@ export const roadmaps: Roadmap[] = [
         detail: "Play with the interactive visualizer first.",
         href: "/optimization-corner",
       },
-      { title: "Duality", detail: "Every problem has a shadow problem." },
-      { title: "Gradient methods", detail: "How modern machine learning actually optimizes." },
+      {
+        title: "Duality",
+        detail: "Every problem has a shadow problem - Ch. 5 of Boyd & Vandenberghe.",
+      },
+      {
+        title: "Gradient methods",
+        detail: "How modern machine learning actually optimizes - a beautifully interactive explainer.",
+        href: "https://distill.pub/2017/momentum/",
+      },
     ],
   },
   {
@@ -120,12 +161,188 @@ export const roadmaps: Roadmap[] = [
         detail: "Divisibility, modular arithmetic, and Diophantine equations.",
         href: "https://artofproblemsolving.com/",
       },
-      { title: "Inequalities", detail: "AM-GM, Cauchy-Schwarz, and rearrangement." },
-      { title: "Olympiad combinatorics", detail: "Pigeonhole, invariants, extremal arguments." },
+      {
+        title: "Inequalities",
+        detail: "AM-GM, Cauchy-Schwarz, and rearrangement. Book: The Cauchy-Schwarz Master Class (J. Michael Steele).",
+      },
+      {
+        title: "Olympiad combinatorics",
+        detail:
+          "Pigeonhole, invariants, extremal arguments. Book: Principles and Techniques in Combinatorics (Chen & Koh).",
+      },
       {
         title: "Putnam & Simon Marais prep",
         detail: "Past papers with full solutions.",
         href: "https://kskedlaya.org/putnam-archive/",
+      },
+    ],
+  },
+  {
+    id: "discrete-cs",
+    topic: "Discrete Math & Theoretical CS",
+    glyph: "⊆",
+    color: "accent2",
+    blurb:
+      "No calculus required: the logic, counting, and graphs that every algorithm quietly leans on.",
+    steps: [
+      {
+        title: "Logic & proof techniques",
+        detail: "Propositional/predicate logic, direct proof, contradiction, induction - a free, full textbook.",
+        href: "https://www.people.vcu.edu/~rhammack/BookOfProof/",
+      },
+      {
+        title: "Sets, relations & functions",
+        detail:
+          "The common language under every other topic on this page. Book: Ch. 2 of Discrete Mathematics and Its Applications (Rosen).",
+      },
+      {
+        title: "Combinatorics",
+        detail: "Counting without listing - permutations, combinations, the pigeonhole principle.",
+      },
+      {
+        title: "Graph theory",
+        detail: "Trees, paths, colorings - the structure behind networks and scheduling. MIT's full course.",
+        href: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/",
+      },
+      {
+        title: "Complexity, informally",
+        detail: "What P vs. NP is actually asking, and why some problems resist every shortcut.",
+        href: "https://www.youtube.com/@Computerphile",
+      },
+    ],
+  },
+  {
+    id: "ml-math",
+    topic: "Mathematics for Machine Learning",
+    glyph: "𝔼",
+    color: "amber",
+    blurb:
+      "Linear algebra, calculus, and probability - the three subjects every ML course assumes you already have. Book: Mathematics for Machine Learning (Deisenroth, Faisal, Ong) - free at mml-book.github.io.",
+    steps: [
+      {
+        title: "Linear algebra, applied",
+        detail: "Vectors, matrices, and eigen-decomposition as data transformations, not abstractions.",
+        href: "https://www.3blue1brown.com/topics/linear-algebra",
+      },
+      {
+        title: "Multivariable calculus",
+        detail: "Gradients, Jacobians, and the chain rule - i.e. what backpropagation actually is.",
+        href: "https://www.3blue1brown.com/topics/calculus",
+      },
+      {
+        title: "Probability & statistics",
+        detail: "Distributions, expectation, and maximum likelihood - how models learn from data.",
+        href: "https://www.youtube.com/@statquest",
+      },
+      {
+        title: "Optimization essentials",
+        detail: "Gradient descent and convexity - see the Optimization roadmap for the full path.",
+        href: "/optimization-corner",
+      },
+      {
+        title: "Information theory, a first look",
+        detail: "Entropy and KL divergence - why loss functions are shaped the way they are.",
+        href: "https://colah.github.io/posts/2015-09-Visual-Information/",
+      },
+    ],
+  },
+  {
+    id: "diffeq-dynamics",
+    topic: "Differential Equations & Dynamical Systems",
+    glyph: "Δ",
+    color: "violet",
+    blurb: "How systems change over time - from a single ODE to chaos and strange attractors.",
+    steps: [
+      {
+        title: "First-order ODEs",
+        detail: "Separable, linear, and exact equations - the modelling toolkit.",
+        href: "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/",
+      },
+      {
+        title: "Linear systems & eigenvalues",
+        detail:
+          "Coupled equations solved by diagonalising - ties straight back to Linear Algebra. Book: Differential Equations, Dynamical Systems, and an Introduction to Chaos (Hirsch, Smale, Devaney).",
+      },
+      {
+        title: "Stability & phase portraits",
+        detail: "Where a system settles, oscillates, or blows up - read without solving anything.",
+      },
+      {
+        title: "Nonlinear dynamics & chaos",
+        detail: "Bifurcations and sensitive dependence - play with the gallery's strange attractors.",
+        href: "/gallery",
+      },
+      {
+        title: "A first look at PDEs",
+        detail:
+          "Heat, wave, and Laplace equations - one variable becomes a field. Book: Partial Differential Equations: An Introduction (Strauss).",
+      },
+    ],
+  },
+  {
+    id: "number-theory-crypto",
+    topic: "Number Theory & Cryptography",
+    glyph: "≡",
+    color: "lime",
+    blurb: "Primes and modular arithmetic, and how they end up keeping the internet secure.",
+    steps: [
+      {
+        title: "Divisibility & modular arithmetic",
+        detail:
+          "Clock arithmetic, formalised - the base layer for everything below. Book: Elementary Number Theory (Burton).",
+      },
+      {
+        title: "The Euclidean algorithm",
+        detail: "GCDs fast, plus Bezout's identity: gcd(a,b) = ax + by for some integers x, y.",
+      },
+      {
+        title: "Fermat's & Euler's theorems",
+        detail: "Why a^(p-1) ≡ 1 (mod p) - the fact that makes RSA work.",
+        href: "https://www.youtube.com/@numberphile",
+      },
+      {
+        title: "RSA, end to end",
+        detail: "Build public-key encryption from the three facts above.",
+        href: "https://www.youtube.com/@Computerphile",
+      },
+      {
+        title: "Elliptic curves, a first look",
+        detail:
+          "The math behind modern (post-RSA) cryptography. Book: An Introduction to Mathematical Cryptography (Hoffstein, Pipher, Silverman).",
+      },
+    ],
+  },
+  {
+    id: "quant-finance",
+    topic: "Mathematical Finance & Quant",
+    glyph: "Σ",
+    color: "magenta",
+    blurb: "Probability meets money - for quant-interview prep, and for understanding what a trading desk actually does.",
+    steps: [
+      {
+        title: "Time value of money",
+        detail:
+          "Present value, compounding, and why a rupee today beats a rupee next year. Book: Investment Science (Luenberger).",
+      },
+      {
+        title: "Probability, revisited",
+        detail: "Random variables and expectation - see the Probability roadmap for the full build-up.",
+      },
+      {
+        title: "Random walks & Brownian motion",
+        detail:
+          "The model underneath most price processes. Book: An Introduction to Stochastic Processes (Karlin & Taylor).",
+      },
+      {
+        title: "Black-Scholes, the intuition",
+        detail:
+          "Why option prices follow a PDE - understand the idea before the derivation. Book: Options, Futures, and Other Derivatives (Hull) - the standard reference.",
+      },
+      {
+        title: "Quant interview prep",
+        detail:
+          "Brainteasers, mental math, and expected-value puzzles under time pressure. Book: Heard on The Street (Timothy Crack) - the classic prep book.",
+        href: "https://www.wilmott.com/",
       },
     ],
   },
@@ -211,6 +428,28 @@ export const resourceGroups: ResourceGroup[] = [
       },
     ],
   },
+  {
+    heading: "Compute",
+    glyph: "⌘",
+    color: "accent2",
+    items: [
+      {
+        label: "GeoGebra",
+        desc: "Drag-and-drop geometry, algebra, and calculus - see it before you prove it.",
+        href: "https://www.geogebra.org/",
+      },
+      {
+        label: "Desmos",
+        desc: "A graphing calculator good enough to build intuition on its own.",
+        href: "https://www.desmos.com/calculator",
+      },
+      {
+        label: "Jupyter / Google Colab",
+        desc: "Free notebooks for turning a roadmap topic into working code.",
+        href: "https://colab.research.google.com/",
+      },
+    ],
+  },
 ];
 
 export interface Course {
@@ -226,4 +465,6 @@ export const courses: Course[] = [
   { name: "Probability & Statistics", note: "Distributions and inference" },
   { name: "Complex Analysis", note: "Holomorphic functions and contours" },
   { name: "Numerical Methods", note: "Approximation and computation" },
+  { name: "Discrete Mathematics", note: "Logic, sets, counting, and graphs" },
+  { name: "Number Theory", note: "Primes, modular arithmetic, and cryptography" },
 ];
