@@ -1,11 +1,6 @@
-// Served at the GitHub Pages project sub-path
-// https://nightwings24.github.io/optimatx-website/ for now, so everything
-// must be prefixed with the repo name.
-//
-// WHEN MOVING TO THE optimatx.in ROOT DOMAIN: set this to "" (empty string),
-// restore public/CNAME (containing "optimatx.in"), and set the custom
-// domain in the repo's Pages settings.
-const basePath = "/optimatx-website";
+// Empty basePath for Vercel / custom domain deployment.
+// For GitHub Pages at a sub-path, set this to "/optimatx-website".
+const basePath = "";
 
 const b64 = (v) => (v ? Buffer.from(v, "utf8").toString("base64") : "");
 
