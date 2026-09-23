@@ -1,6 +1,10 @@
 // Empty basePath for Vercel / custom domain deployment.
-// For GitHub Pages at a sub-path, set this to "/optimatx-website".
-const basePath = "";
+// For GitHub Pages at a sub-path, set NEXT_PUBLIC_BASE_PATH=/optimatx-website
+// (the GitHub Pages CI can export it), else default to that sub-path so a
+// plain `next build` deploys correctly to github.io/optimatx-website.
+const basePath =
+  process.env.NEXT_PUBLIC_BASE_PATH ??
+  (process.env.VERCEL ? "" : "/optimatx-website");
 
 const b64 = (v) => (v ? Buffer.from(v, "utf8").toString("base64") : "");
 

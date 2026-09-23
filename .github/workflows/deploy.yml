@@ -27,6 +27,7 @@ jobs:
       - name: Build (static export → ./out)
         run: npm run build
         env:
+          NEXT_PUBLIC_BASE_PATH: /optimatx-website
           NEXT_PUBLIC_FORM_ENDPOINT: ${{ secrets.NEXT_PUBLIC_FORM_ENDPOINT }}
           NEXT_PUBLIC_WEB3FORMS_KEY: ${{ secrets.NEXT_PUBLIC_WEB3FORMS_KEY }}
           NEXT_PUBLIC_GCAL_SRC: ${{ secrets.NEXT_PUBLIC_GCAL_SRC }}
